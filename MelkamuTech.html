@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Melkamu Tech</title>
+    <link rel="stylesheet" href="MelkamuTech.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-gray-950 via-gray-900 to-black text-gray-100 font-sans">
+
+    <!-- Header -->
+    <header class="bg-black/60 backdrop-blur border-b border-blue-500/20">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+            <a href="https://melkamu-b.github.io"
+                class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                Melkamu Tech
+            </a>
+            <nav class="space-x-6">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#about" class="hover:text-cyan-400 transition">About</a>
+                <a href="#projects" class="hover:text-purple-400 transition">Projects</a>
+                <a href="#contact" class="hover:text-pink-400 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="py-24 text-center">
+        <h2
+            class="text-5xl font-bold mb-6 bg-gradient-to-b from-blue-400 via-cyan-400 to-purple-500 bg-clip-text text-transparent">
+            Welcome to Melkamu Tech
+        </h2>
+        <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+            Melkamu Tech is a personal technology portfolio focused on building real-world software solutions.
+            I am a second year computer science student interested in web development, system development, and modern
+            programming technologies.
+            My goal is to create useful digital tools that solve real problems in education and business.
+        </p>
+        <button id="view-work" type="button"
+            class="mt-8 px-8 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl hover:scale-105 transition shadow-lg">
+            View My Work
+        </button>
+        <button id="view-docs" type="button" aria-expanded="false" aria-controls="documentation"
+            class="mt-8 px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl hover:scale-105 transition shadow-lg">
+            Website Documentation
+        </button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-6 text-cyan-400">About Me</h3>
+            <p class="text-gray-400 leading-relaxed">
+                I am Melkamu, a computer science student and passionate software developer.
+                I enjoy designing and developing software systems that improve efficiency and solve complex problems.
+                My main interests include cybersecurity, web application development, database systems, and software
+                engineering.
+                I am continuously learning new technologies and improving my programming skills to become a professional
+                software engineer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-purple-400">Projects</h3>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-gradient-to-br from-blue-900/40 to-black p-6 rounded-2xl shadow-lg border border-blue-500/20 hover:scale-105 transition">
+                    <h4 class="text-xl font-semibold mb-3 text-blue-400">Student Registration</h4>
+                    <p class="text-gray-400">
+                        This student registration demo collects a student ID, name, gender, email, and department.
+                        Browser validation checks required fields and email format; after submission, it displays a
+                        confirmation and clears the form. This front-end prototype does not save records to a server or
+                        database.
+                    </p>
+                    <a href="Projects/University Register.html"
+                        class="project-link rounded-lg border border-cyan-500/40 px-4 py-2 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-500/10 hover:text-cyan-200">
+                        Open DMU Student Registration
+                    </a>
+                </div>
+
+                <div
+                    class="bg-gradient-to-br from-purple-900/40 to-black p-6 rounded-2xl shadow-lg border border-purple-500/20 hover:scale-105 transition">
+                    <h4 class="text-xl font-semibold mb-3 text-purple-300">To-do List</h4>
+                    <p class="text-gray-400">
+                        A browser-based task organizer for adding tasks, setting priorities and dates, and tracking
+                        completion.
+                    </p>
+                    <a href="Projects/todo-list/todolist.html"
+                        class="project-link text-cyan-300 hover:text-cyan-200">Open To-do List</a>
+                </div>
+
+                <div
+                    class="bg-gradient-to-br from-blue-900/40 to-black p-6 rounded-2xl shadow-lg border border-blue-500/20 hover:scale-105 transition">
+                    <h4 class="text-xl font-semibold mb-3 text-blue-300">Second To-do List</h4>
+                    <p class="text-gray-400">
+                        An interactive task-list project demonstrating front-end task management in the browser.
+                    </p>
+                    <a href="projects/todo-list/myTodolist.html"
+                        class="project-link text-cyan-300 hover:text-cyan-200">Open The Second To-do List</a>
+                </div>
+
+                <div
+                    class="bg-gradient-to-br from-cyan-900/40 to-black p-6 rounded-2xl shadow-lg border border-cyan-500/20 hover:scale-105 transition">
+                    <h4 class="text-xl font-semibold mb-3 text-cyan-300">ASCII Key Code</h4>
+                    <p class="text-gray-400">
+                        A small JavaScript tool that shows the ASCII character code of any key you press, using keyboard
+                        events.
+                    </p>
+                    <a href="projects/ASCII.html" class="project-link text-cyan-300 hover:text-cyan-200">Open ASCII Key
+                        Code</a>
+                </div>
+
+                <div
+                    class="bg-gradient-to-br from-purple-900/40 to-black p-6 rounded-2xl shadow-lg border border-purple-500/20 hover:scale-105 transition">
+                    <h4 class="text-xl font-semibold mb-3 text-purple-300">JavaScript Calculator</h4>
+                    <p class="text-gray-400">
+                        A browser calculator with a live display, clear and delete controls, and the standard arithmetic
+                        operators.
+                    </p>
+                    <a href="projects/calculator/index.html" class="project-link text-cyan-300 hover:text-cyan-200">Open
+                        JavaScript Calculator</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Documentation Section -->
+    <section id="documentation" class="py-20 bg-black/20" hidden>
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3
+                    class="text-4xl font-bold mb-6 bg-gradient-to-r from-green-400 to-cyan-400 bg-clip-text text-transparent">
+                    Website Documentation</h3>
+                <p class="text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                    This documentation explains the purpose, structure, technologies, features, development process,
+                    testing, deployment, and future improvements of the Melkamu Tech personal portfolio website.
+                </p>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-green-400">1. Introduction</h4>
+                <p>Melkamu Tech is a personal portfolio website designed to present the developer's background,
+                    technical interests, software projects, and contact information in a modern and responsive web
+                    interface. It provides a centralized platform where visitors can learn about the developer, explore
+                    software projects, and access working project demonstrations.</p>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-blue-400">2. Project Information</h4>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="doc-tile">
+                        <h5>Project Name</h5>
+                        <p>Melkamu Tech Personal Portfolio Website</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5>Project Type</h5>
+                        <p>Personal Portfolio / Web Application</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5>Main Technologies</h5>
+                        <p>HTML5, CSS3, Tailwind CSS and JavaScript</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5>Deployment</h5>
+                        <p>GitHub Pages</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-purple-400">3. Purpose of the Website</h4>
+                <p class="mb-5">The main purpose of Melkamu Tech is to create a professional online portfolio where
+                    software development skills, academic interests, and practical programming projects can be presented
+                    in one location.</p>
+                <ul>
+                    <li>Present personal information.</li>
+                    <li>Showcase software development projects.</li>
+                    <li>Demonstrate programming skills.</li>
+                    <li>Provide access to project demonstrations.</li>
+                    <li>Provide contact information.</li>
+                    <li>Create a professional online presence.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-cyan-400">4. Project Objectives</h4>
+                <ul>
+                    <li>Develop a professional portfolio website.</li>
+                    <li>Practice HTML5 development.</li>
+                    <li>Practice CSS and Tailwind CSS.</li>
+                    <li>Develop JavaScript functionality.</li>
+                    <li>Create responsive web layouts.</li>
+                    <li>Showcase programming projects.</li>
+                    <li>Practice web deployment.</li>
+                    <li>Build a professional developer identity.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-blue-400">5. Website Structure</h4>
+                <ul>
+                    <li><strong>Header:</strong> Contains the Melkamu Tech brand and navigation menu.</li>
+                    <li><strong>Home:</strong> Introduces the website and developer.</li>
+                    <li><strong>About:</strong> Provides information about the developer and website.</li>
+                    <li><strong>Projects:</strong> Displays software projects and project links.</li>
+                    <li><strong>Documentation:</strong> Provides technical information about the website.</li>
+                    <li><strong>Contact:</strong> Provides a form for visitors to send messages.</li>
+                    <li><strong>Footer:</strong> Displays copyright information.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-green-400">6. Technologies Used</h4>
+                <div class="grid md:grid-cols-4 gap-5">
+                    <div class="doc-tile">
+                        <h5 class="text-orange-400">HTML5</h5>
+                        <p>Creates the structure and content of the website.</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5 class="text-blue-400">CSS3</h5>
+                        <p>Customizes the visual appearance and layout.</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5>Tailwind CSS</h5>
+                        <p>Provides utility classes for responsive, modern interface design.</p>
+                    </div>
+                    <div class="doc-tile">
+                        <h5 class="text-yellow-400">JavaScript</h5>
+                        <p>Provides interactive functionality and dynamic behavior.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-purple-400">7. Portfolio Projects</h4>
+                <ul>
+                    <li><strong>Student Registration:</strong> A front-end prototype that collects student ID, name,
+                        gender, email and department, with browser validation for required fields and email format.</li>
+                    <li><strong>To-do List:</strong> A browser-based task manager for creating tasks, assigning
+                        priorities, managing dates and tracking completion.</li>
+                    <li><strong>JavaScript To-do List:</strong> An interactive application demonstrating DOM
+                        manipulation, events and task management.</li>
+                    <li><strong>ASCII Key Code:</strong> A utility that detects keyboard input and displays the pressed
+                        key's code.</li>
+                    <li><strong>JavaScript Calculator:</strong> A browser calculator implementing standard arithmetic
+                        operations.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-pink-400">8. Responsive Web Design</h4>
+                <p>The website works on desktops, laptops, tablets and mobile devices. Tailwind CSS responsive utilities
+                    adapt the layout to the screen size.</p>
+                <pre
+                    class="mt-6 text-green-400"><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-indigo-400">9. User Interface Design</h4>
+                <ul>
+                    <li>Dark technology-oriented background.</li>
+                    <li>Blue, cyan, purple and pink gradient colors.</li>
+                    <li>Rounded project cards with hover animations.</li>
+                    <li>Clear navigation between sections.</li>
+                    <li>Responsive project grid.</li>
+                    <li>Consistent typography and spacing.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-red-400">10. Contact System</h4>
+                <p>The contact section provides Name, Email and Message fields. HTML form validation ensures required
+                    fields are completed before submission, and a success message is shown afterwards.</p>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-gray-200">11. Project File Structure</h4>
+                <pre class="text-green-400"><code>Tech/
+├── MelkamuTech.html
+├── MelkamuTech.css
+├── MelkamuTech.js
+├── DMU_Student_Registration.html
+└── projects/
+    ├── todolist.html
+    └── javascript/
+        ├── myTodolist.html
+        ├── ASCII.html
+        └── calculator/
+            ├── index.html
+            ├── style.css
+            └── calculator.js</code></pre>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-cyan-400">12. System Architecture</h4>
+                <pre
+                    class="text-cyan-300"><code>User → Web Browser → HTML + CSS (Tailwind) → JavaScript → Interactive Website → Project Pages</code></pre>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-yellow-400">13. Testing</h4>
+                <ul>
+                    <li><strong>Functional:</strong> Check buttons, navigation, forms and project links.</li>
+                    <li><strong>Browser:</strong> Test in Chrome, Edge and Firefox.</li>
+                    <li><strong>Responsive:</strong> Test desktop, tablet and mobile screen sizes.</li>
+                    <li><strong>Links:</strong> Verify that every project path works correctly.</li>
+                    <li><strong>Automated:</strong> Jest tests in page.test.js check the page structure, links and
+                        interactions.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-red-400">14. Security Considerations</h4>
+                <p class="mb-5">Security should be considered when the portfolio is expanded with backend functionality.
+                </p>
+                <ul>
+                    <li>Validate user input on client and server.</li>
+                    <li>Use HTTPS.</li>
+                    <li>Protect against XSS attacks.</li>
+                    <li>Protect database queries.</li>
+                    <li>Use spam protection for contact forms.</li>
+                    <li>Apply authentication if required.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-violet-400">15. Future Improvements</h4>
+                <ul>
+                    <li><strong>Dark / Light Mode:</strong> Allow visitors to switch themes.</li>
+                    <li><strong>Project Search and Categories:</strong> Search and organize projects by technology and
+                        type.</li>
+                    <li><strong>GitHub Integration:</strong> Add repository links to each project.</li>
+                    <li><strong>Backend Contact System:</strong> Connect the contact form to a backend service and
+                        database.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h4 class="text-cyan-400">16. Conclusion</h4>
+                <p>Melkamu Tech combines HTML5, CSS3, Tailwind CSS and JavaScript into a modern, responsive portfolio
+                    that presents personal information, software projects, technical interests and contact
+                    functionality. It demonstrates practical front-end development, responsive design, JavaScript
+                    interaction, project organization and web deployment, and can grow as new projects and technologies
+                    are added.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-6 text-pink-400">Contact</h3>
+            <p class="text-gray-400 mb-8">
+                If you are interested in working with me, collaborating on a project, or learning more about my software
+                development work,
+                feel free to send me a message using the form below.
+            </p>
+
+            <form id="contact-form" class="space-y-4">
+                <input type="text" placeholder="Your Name" required
+                    class="w-full p-3 rounded-xl bg-black/60 border border-gray-700 focus:outline-none focus:border-blue-500">
+                <input type="email" placeholder="Your Email" required
+                    class="w-full p-3 rounded-xl bg-black/60 border border-gray-700 focus:outline-none focus:border-cyan-500">
+                <textarea placeholder="Write your message here..." rows="4" required
+                    class="w-full p-3 rounded-xl bg-black/60 border border-gray-700 focus:outline-none focus:border-purple-500"></textarea>
+                <p id="contact-status" role="status" aria-live="polite"></p>
+                <button type="submit"
+                    class="px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl hover:scale-105 transition shadow-lg">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-500 border-t border-gray-800">
+        <p>© 2026 Melkamu Tech. All rights reserved.</p>
+    </footer>
+
+    <script src="MelkamuTech.js" defer></script>
+</body>
+
+</html>
