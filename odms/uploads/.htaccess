@@ -1,3 +1,0 @@
-# Documents are streamed only through proctor/document.php after a role check
-Require all denied
-Options -Indexes -ExecCGI
